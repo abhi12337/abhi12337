@@ -1,6 +1,6 @@
 ## Hi, I'm Abheesht Tripathi 👋
 
-**I build and secure AI and backend systems.**
+**I build AI agents and the backends behind them, and make them safe to ship.**
 I test AI agents for prompt injection and tool misuse, and build Postgres / Supabase backends that hold up.
 AI Security & Backend Engineer · Go · Python · Node.js · Postgres · Docker · Kubernetes · AWS · Azure
 
@@ -12,21 +12,27 @@ AI Security & Backend Engineer · Go · Python · Node.js · Postgres · Docker 
 
 | Study | Result |
 |---|---|
-| **[MCP Safety Board](https://mcp-safety-board.pages.dev)**: popular open-source MCP servers graded A–F on safety hygiene (tool safety labels, pinned installs, risky config), every grade checked by hand | Only **5 of 191** pin the version in their install instructions. [Check your own MCP setup](https://mcp-safety-board.pages.dev/check) · [request a re-check](https://github.com/abhi12337/mcp-safety-board) |
-| **25 popular open-source Supabase projects** (about 240K GitHub stars combined), every finding read by hand | **3 of 22** real apps had a policy that let other people read or change users' data. Being reported privately to the maintainers, not named |
+| **[MCP server safety directory](https://aireviewready.in/mcp/servers/)**: popular open-source MCP servers graded A–F on safety hygiene (tool safety labels, pinned installs, risky config); every published grade checked against the code, with the file and line | Only **5 of 191** pin the version in their install instructions. [Full report](https://aireviewready.in/mcp/report/2026-12/) · [check your own MCP config](https://aireviewready.in/tools/mcp-config-checker/) · [request a re-check](https://github.com/abhi12337/mcp-safety-board) |
+| **25 popular open-source Supabase projects** (about 240K GitHub stars combined), every finding reviewed against the code | **3 of 22** real apps had a policy that let other people read or change users' data. Being reported privately to the maintainers, not named |
 
 Security findings in other people's code go to the maintainers privately first. I only publish totals.
 
 ### 🎮 Try it
 
-- **[Spot the AI attack](https://abhi12337.github.io/checks/spot-the-ai-attack/)**: a 2-minute game with 10 real AI agent attacks (poisoned MCP tools, invisible rules-file text, zero-click image leaks). Tap the line that hijacks the AI.
-- **[Local Code Checks](https://abhi12337.github.io/checks/)**: the checkers below, running in your browser. Nothing is uploaded.
+- **[Spot the AI attack](https://aireviewready.in/checks/spot-the-ai-attack/)**: a 2-minute game with 10 real AI agent attacks (poisoned MCP tools, invisible rules-file text, zero-click image leaks). Tap the line that hijacks the AI.
+- **[Free checks in your browser](https://aireviewready.in/checks/)**: the checkers below, running locally in the page. Nothing is uploaded.
 
 ---
 
 ### 🛡️ Open-source security tools
 
-Static checkers that print the exact fix and fail CI. Standard library only, MIT.
+**[reviewready](https://github.com/abhi12337/reviewready)**: one command that runs all of the checks below on an AI app repo and grades it A–F, with the file, line and fix for every finding. GitHub Action included.
+
+```bash
+uvx --from git+https://github.com/abhi12337/reviewready reviewready scan .
+```
+
+The individual checkers: each prints the exact fix and fails CI. Standard library only, MIT.
 
 | Tool | Catches |
 |---|---|
@@ -47,6 +53,6 @@ Static checkers that print the exact fix and fail CI. Standard library only, MIT
 
 ### 💼 Work with me
 
-I review and fix AI agents and backends: agent tool permissions, Supabase and Firebase access rules, Postgres performance, webhooks and queues. Fixed scope, fixed price, written results.
+I build AI agents and apps, and review and fix the ones you have: agent tool permissions, Supabase and Firebase access rules, Postgres performance, webhooks and queues. Fixed scope, fixed price, written results. More at [aireviewready.in](https://aireviewready.in/).
 
 📫 abheeshttripathi890@gmail.com · 𝕏 [@AbheeshtTr10795](https://x.com/AbheeshtTr10795)
